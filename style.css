@@ -2604,3 +2604,54 @@ body {
     }
 
 }
+
+
+/* =========================================================
+   FOTO DE LA PANTALLA FINAL
+========================================================= */
+
+.ending-photo {
+    width: 105px;
+    height: 105px;
+
+    margin: 5px auto 12px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    border-radius: 50%;
+}
+
+
+.ending-photo img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center center;
+
+    border-radius: 50%;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+
+    .ending-photo {
+        width: 95px;
+        height: 95px;
+
+        margin:
+            0 auto 10px;
+    }
+
+}
