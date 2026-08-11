@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Para Gabi 💗</title>
+
+    <!-- ==========================================
+         FUENTES
+    =========================================== -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- ==========================================
+         ICONOS
+    =========================================== -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- ==========================================
+         CSS
+    =========================================== -->
+    <link rel="stylesheet"
+          href="style.css">
+</head>
+
+<body>
+
+
+    <!-- ==================================================
+         MÚSICA DE FONDO
+    ================================================== -->
+
+    <audio id="backgroundMusic" loop>
+        <source src="musica1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ==================================================
+         FONDO
+    ================================================== -->
+
+    <div id="background"></div>
+
+    <div class="stars"></div>
+
+    <div class="floating-hearts"></div>
+
+    <!-- ==================================================
+         PANTALLA DE BIENVENIDA
+    ================================================== -->
+
+    <section id="welcome" class="screen">
+
+        <div class="welcome-card">
+
+            <div class="welcome-decoration decoration-1">🌸</div>
+            <div class="welcome-decoration decoration-2">💗</div>
+            <div class="welcome-decoration decoration-3">✨</div>
+            <div class="welcome-decoration decoration-4">🌷</div>
+
+            <div class="heart-pulse">
+                💗
+            </div>
+
+            <p id="intro1">
+                Para una persona muy especial...
+            </p>
+
+            <h1 id="intro2">
+                Feliz Cumpleaños
+            </h1>
+
+            <div class="name-line"></div>
+
+            <h2 id="intro3">
+                Gabi
+            </h2>
+
+            <p class="age">
+                27 años ✨
+            </p>
+
+            <p class="small-intro">
+                Preparé algo especialmente para ti
+            </p>
+
+            <button id="openBtn"
+                    class="main-button">
+
+                <span>Abrir mi regalo</span>
+
+                <i class="fa-solid fa-gift"></i>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         TARJETA
+    ================================================== -->
+
+    <section id="cardSection"
+             class="screen hidden">
+
+        <div class="card-wrapper">
+
+            <div class="card"
+                 id="birthdayCard">
+
+
+                <!-- ======================================
+                     PORTADA
+                ======================================= -->
+
+                <div class="front">
+
+                    <!-- Decoraciones -->
+
+                    <div class="corner-flower top-left">
+                        🌸
+                    </div>
+
+                    <div class="corner-flower top-right">
+                        🌸
+                    </div>
+
+                    <div class="corner-flower bottom-left">
+                        🌷
+                    </div>
+
+                    <div class="corner-flower bottom-right">
+                        🌷
+                    </div>
+
+
+                    <!-- Brillos -->
+
+                    <div class="sparkle sparkle-1">
+                        ✦
+                    </div>
+
+                    <div class="sparkle sparkle-2">
+                        ✧
+                    </div>
+
+                    <div class="sparkle sparkle-3">
+                        ✦
+                    </div>
+
+
+                    <div class="front-content">
+
+                        <div class="birthday-icon">
+                            🎂
+                        </div>
+
+                        <div class="elegant-line"></div>
+
+                        <p class="front-small">
+                            PARA TI
+                        </p>
+
+                        <h1>
+                            Feliz Cumpleaños
+                        </h1>
+
+                        <h2>
+                            Gabi
+                        </h2>
+
+                        <div class="front-age">
+                            27 ✨
+                        </div>
+
+                        <p class="front-message">
+                            Una pequeña sorpresa
+                            hecha con mucho cariño 💗
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ======================================
+                     INTERIOR
+                ======================================= -->
+
+                <div class="inside">
+
+                    <div class="inside-background"></div>
+
+                    <!-- FOTO PRINCIPAL -->
+
+                    <div class="photo-frame">
+
+                        <div class="photo-decoration">
+                            🌸
+                        </div>
+
+                        <img src="img/foto-gabi.jpg"
+                             alt="Foto de Gabi"
+                             class="gabi-photo"
+                             onerror="this.src='https://placehold.co/500x500/ffd6e8/d34d82?text=Foto+de+Gabi'">
+
+                    </div>
+
+
+                    <div class="letter">
+
+                        <h1>
+                            Para ti, Gabi 💗
+                        </h1>
+
+                        <div class="small-divider">
+                            ✦ ✦ ✦
+                        </div>
+
+                        <div id="typewriter"></div>
+
+
+                        <!-- FIRMA -->
+
+                        <div class="signature">
+
+                            <span>
+                                Con mucho cariño,
+                            </span>
+
+                            <strong>
+                                💗
+                            </strong>
+
+                        </div>
+
+
+                        <!-- BOTÓN -->
+
+                        <div class="continue-container">
+
+                            <button id="continueBtn">
+
+                                Continuar
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         PASTEL
+    ================================================== -->
+
+    <section id="cakeSection"
+             class="screen hidden">
+
+        <div class="cake-card">
+
+            <div class="cake-stars">
+                ✨　💗　✨
+            </div>
+
+            <p class="cake-subtitle">
+                Y ahora...
+            </p>
+
+            <h1>
+                Pide un deseo
+            </h1>
+
+            <p class="cake-text">
+                Cierra los ojos,
+                piensa en algo bonito
+                y pide tu deseo. 💗
+            </p>
+
+
+            <!-- PASTEL -->
+
+            <div class="cake-container">
+
+                <div class="cake-glow"></div>
+
+                <div class="cake">
+                    🎂
+                </div>
+
+                <div id="flame"
+                     class="flame">
+                </div>
+
+            </div>
+
+
+            <button id="blowBtn"
+                    class="wish-button">
+
+                <i class="fa-solid fa-wind"></i>
+
+                Soplar la vela
+
+            </button>
+
+
+            <p id="wishMessage">
+                ✨ ¡Que todos tus deseos se hagan realidad! ✨
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         PANTALLA FINAL
+    ================================================== -->
+
+    <section id="ending"
+             class="screen hidden">
+
+        <div class="ending-card">
+
+            <div class="ending-photo">
+
+                <img src="img/foto-gabi-2.jpg"
+                     alt="Gabi"
+                     onerror="this.src='https://placehold.co/500x500/ffd6e8/d34d82?text=Gabi+💗'">
+
+            </div>
+
+
+            <div class="ending-heart">
+                💗
+            </div>
+
+
+            <h1>
+                Para una persona
+                increíble
+            </h1>
+
+
+            <p id="finalText">
+
+                Algunas personas llegan a nuestra vida
+                y simplemente pasan...
+
+                <br>
+
+                Pero existen personas que dejan una
+                huella especial.
+
+                <br><br>
+
+                <strong>
+                    Tú eres una de ellas, Gabi.
+                </strong>
+
+                <br>
+
+                Gracias por ser esa persona que está,
+                que escucha, que acompaña y que hace
+                que incluso los momentos difíciles
+                sean un poquito más fáciles.
+
+                <br>
+            </p>
+
+
+            <div class="final-message">
+
+                Que nunca te falten motivos
+                para sonreír. 🌸
+
+                <br>
+
+                Y que la vida te devuelva
+                todo lo bonito que das. 💗
+
+            </div>
+
+
+            <div class="final-signature">
+                Feliz cumpleaños, Gabi ✨
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
